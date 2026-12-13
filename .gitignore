@@ -7,3 +7,7 @@ backend/data/*
 __pycache__/
 site/
 .pytest_cache/
+
+# Published as GitHub Release assets
+/docs/files/slides/Cha13_neural_network.zip
+/docs/files/slides/Cha14_AIGC.zip

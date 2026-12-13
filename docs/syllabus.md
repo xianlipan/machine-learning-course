@@ -7,13 +7,31 @@ hide:
 <div class="syllabus-map">
   <div class="syllabus-map__viewport">
     <div class="syllabus-map__canvas">
-      <img src="../images/学习大纲.png" alt="机器学习探索之旅课程学习大纲，共包含 16 次课程">
-      <svg class="syllabus-map__overlay" viewBox="0 0 2172 724" role="img" aria-label="从第 1 次课到第 16 次课的学习路线">
+      <img src="../images/学习大纲.png" alt="机器学习探索之旅课程学习大纲，共包含 15 次课程">
+      <svg class="syllabus-map__overlay" viewBox="0 0 2172 724" role="img" aria-label="从第 1 次课机器学习简介到第 15 次课项目展示的学习路线">
         <defs>
           <filter id="traveler-shadow" x="-50%" y="-50%" width="200%" height="200%">
             <feDropShadow dx="0" dy="5" stdDeviation="4" flood-opacity="0.35"/>
           </filter>
         </defs>
+
+        <!-- 用云朵和纸飞机衔接生成世界与项目展示，终点编号与课程表一致。 -->
+        <g aria-hidden="true">
+          <path d="M 1764 597 C 1735 589 1738 534 1778 527 Q 1780 486 1819 484
+                   C 1828 464 1860 464 1870 483 Q 1907 479 1915 519
+                   C 1975 515 1986 591 1939 599 Q 1914 617 1884 603
+                   Q 1851 619 1828 602 Q 1793 616 1764 597 Z"
+                fill="#fff7fc" stroke="#ffc5df" stroke-width="3"/>
+          <path d="M 1784 551 Q 1804 562 1826 538" fill="none" stroke="#84bcff"
+                stroke-width="4" stroke-linecap="round" stroke-dasharray="2 9"/>
+          <g stroke="#295cb7" stroke-width="3" stroke-linejoin="round">
+            <path d="M 1815 516 L 1888 495 L 1862 549 L 1844 533 L 1831 541 L 1831 524 Z" fill="#d3edff"/>
+            <path d="M 1831 524 L 1888 495 L 1844 533 L 1831 541 Z" fill="#73b6ff"/>
+          </g>
+          <path d="M 1906 532 l 4 11 11 4 -11 4 -4 11 -4 -11 -11 -4 11 -4 Z" fill="#ffbd33"/>
+          <rect x="2046" y="225" width="42" height="33" rx="16" fill="#7138ed"/>
+          <text x="2067" y="250" fill="white" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" font-weight="bold">15</text>
+        </g>
 
         <!-- 路线坐标使用原图的 2172 × 724 坐标系，坐标点为小人脚底中心。 -->
         <path id="syllabus-route"
@@ -33,8 +51,7 @@ hide:
                  L 1465 553
                  L 1610 592
                  L 1737 495
-                 L 1968 574
-                 L 1973 489" />
+                 C 1790 613 1922 625 1973 489" />
 
         <g id="syllabus-traveler" class="syllabus-map__traveler" filter="url(#traveler-shadow)" aria-hidden="true">
           <!-- 背包学生：图形原点位于双脚之间，方便与路线坐标精确对齐。 -->

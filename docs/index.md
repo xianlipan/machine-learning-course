@@ -3,7 +3,7 @@ hide:
   - navigation
 ---
 
-最新课程资料：第 10 次课「决策树和集成学习2」的 [课堂代码 ZIP](files/slides/Cha10_DT_Ensemble.zip){ download } 和 [作业](files/slides/10作业.pdf){ download } 已提供下载。查看[全部课程资料](coursework.md)。
+最新课程资料：第 13 次课「神经网络2」的 [课堂代码 ZIP](https://github.com/xianlipan/machine-learning-course/releases/download/course-code-13-14/Cha13_neural_network.zip){ download } 和 [作业 PDF](files/slides/13作业.pdf){ download }，以及第 14 次课「AIGC」的 [课堂代码 ZIP](https://github.com/xianlipan/machine-learning-course/releases/download/course-code-13-14/Cha14_AIGC.zip){ download } 已提供下载。查看[全部课程资料](coursework.md)。
 
 <section class="home-hero" aria-labelledby="welcome-title">
   <div class="home-hero__copy">

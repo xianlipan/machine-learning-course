@@ -21,7 +21,6 @@ hide:
 | 第 10 次课 | 决策树和集成学习2 | <a href="../files/slides/10决策树和集成学习2.pdf" download>10决策树和集成学习2.pdf</a> | <a href="../files/slides/Cha10_DT_Ensemble.zip" download>Cha10_DT_Ensemble.zip</a> | <a href="../files/slides/10作业.pdf" download>10作业.pdf</a> |
 | 第 11 次课 | 模型评价与选择 | 待发布 | 待发布 | 待发布 |
 | 第 12 次课 | 神经网络1 | <a href="../files/slides/12神经网络1.pdf" download>12神经网络1.pdf</a> | 待发布 | 待发布 |
-| 第 13 次课 | 神经网络2 | <a href="../files/slides/13神经网络2.pdf" download>13神经网络2.pdf</a> | 待发布 | 待发布 |
-| 第 14 次课 | AIGC | <a href="../files/slides/14AIGC.pdf" download>14AIGC.pdf</a> | 待发布 | 待发布 |
-| 第 15 次课 | Diffusion | 待发布 | 待发布 | 待发布 |
-| 第 16 次课 | 项目展示 | 待发布 | 待发布 | 待发布 |
+| 第 13 次课 | 神经网络2 | <a href="../files/slides/13神经网络2.pdf" download>13神经网络2.pdf</a> | <a href="https://github.com/xianlipan/machine-learning-course/releases/download/course-code-13-14/Cha13_neural_network.zip" download>Cha13_neural_network.zip</a> | <a href="../files/slides/13作业.pdf" download>13作业.pdf</a> |
+| 第 14 次课 | AIGC | <a href="../files/slides/14AIGC.pdf" download>14AIGC.pdf</a> | <a href="https://github.com/xianlipan/machine-learning-course/releases/download/course-code-13-14/Cha14_AIGC.zip" download>Cha14_AIGC.zip</a> | 待发布 |
+| 第 15 次课 | 项目展示 | 待发布 | 待发布 | 待发布 |
