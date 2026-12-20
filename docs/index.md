@@ -3,8 +3,6 @@ hide:
   - navigation
 ---
 
-最新课程资料：第 13 次课「神经网络2」的 [课堂代码 ZIP](https://github.com/xianlipan/machine-learning-course/releases/download/course-code-13-14/Cha13_neural_network.zip){ download } 和 [作业 PDF](files/slides/13作业.pdf){ download }，以及第 14 次课「AIGC」的 [课堂代码 ZIP](https://github.com/xianlipan/machine-learning-course/releases/download/course-code-13-14/Cha14_AIGC.zip){ download } 和 [作业 PDF](files/slides/14作业.pdf){ download } 已提供下载。查看[全部课程资料](coursework.md)。
-
 <section class="home-hero" aria-labelledby="welcome-title">
   <div class="home-hero__copy">
     <p class="home-eyebrow">MACHINE LEARNING · 研究生课程</p>
